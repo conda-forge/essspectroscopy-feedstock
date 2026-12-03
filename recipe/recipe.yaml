@@ -1,6 +1,6 @@
 context:
   name: essspectroscopy
-  version: "26.11.3"
+  version: "26.12.0"
   python_min: "3.12"
 
 package:
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/essspectroscopy-${{ version }}.tar.gz
-  sha256: 42bd13b5b97c75ad29b569135ddc274069183467271433a3befcf721d92fd626
+  sha256: d20c73c360165efb31b8da83856cc6ea2438b86de6d8870f5f6c444b5f58acb5
 
 build:
   number: 0
